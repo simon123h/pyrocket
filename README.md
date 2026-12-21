@@ -1,5 +1,7 @@
 # pyrocket
 
+[![CI](https://github.com/simon123h/pyrocket/actions/workflows/ci.yml/badge.svg)](https://github.com/simon123h/pyrocket/actions/workflows/ci.yml)
+
 A 2d self-landing rocket simulation written in Python.
 
 ![](res/sample.png)
